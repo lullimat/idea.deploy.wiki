@@ -5,6 +5,6 @@ Here you will find the detailed information for using the various modules togeth
 ## Wiki Structure
 For ease of use the wiki pages are categorised by means of an initial capital letter as follows:
 
-- I: ``Instructions'' pages containing the steps for some of the procedures, e.g. the installation, the retrieval of the published papers repositories.
-
-- T: ``Tutorials'' pages concerning instructional material for the use of the framework.
+- 
+- **G**: *guide* pages containing the steps for some of the procedures, e.g. the installation, the retrieval of the published papers repositories.
+- **T**: *tutorials* pages concerning instructional material for the use of the framework.
