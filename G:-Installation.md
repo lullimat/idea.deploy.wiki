@@ -61,6 +61,7 @@ If one plans for a long use of the Jupyter server then one can execute the steps
 The installation procedure
 
 ### Uninstall
+These are the steps to undo the modifications to the system introduced during the installation process
 1. Go to the **idea.deploy** root directory
 ```bash
 $ idpy-go
