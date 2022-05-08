@@ -51,6 +51,16 @@ If one plans for a long use of the Jupyter server then one can execute the steps
 ### Aliases
 The installation procedure
 
+### Uninstall
+1. Go to the **idea.deploy** root directory
+```bash
+$ idpy-go
+```
+2. Launch the clean script
+```bash
+$ bash ./idpy-clean.sh
+```
+
 ## Windows Installation
 Work in progress...
 The above procedure has not yet been tested/modified for a Windows environment.
