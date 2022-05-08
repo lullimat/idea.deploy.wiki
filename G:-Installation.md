@@ -2,7 +2,14 @@
 
 The *idea.deploy* framework has been constantly tested and used on Linux and MacOS environments using AMD, Intel and Apple Silicon CPUs, as well as AMD, nVIDIA and Apple Silicon GPUs. As long as the M1 architecture is concerned the only tested python version is the one provided by Home-brew and used through the Rosetta2 compatibility layer.
 
+As of now, **idea.deploy** can be installed on Unix-like systems, such as Linux and MaxOS and it requires bash, Python3 and the necessary libraries for the compilation of pyopencl and pycuda.
+
 ## Unix environment installation
+The main requirement is to use a `bash` shell environment with a `~/.bashrc` file that is loaded by each terminal session.
+
+### Python
+Python is the backbone of the whole **idea.deploy** project.
+Python 3 is the basic requirement and the codebase has been tested with Python 3.5, 3.6, 3.7, 3.8 and 3.9
 
 ### Linux Requirements
 #### CUDA Toolkit and Driver
@@ -21,10 +28,17 @@ $ git clone https://github.com/lullimat/idea.deploy
 ```bash
 $ bash ./idpy-init.sh
 ````
+At the end of the execution of this script some unit tests to check the state of the installation.
 
-At this point you will have the python virtual environment installed together with a few aliases that are sourced through your `~/.bashrc`.
+At this point you will have the python virtual environment installed together with a few aliases that are sourced through your `~/.bashrc`. The aliases needed for the installation process are
+- `idpy-go`: taking the user to the root directory of the **idea.deploy** framework
+- `idpy-load`: loading the **idea.deploy** python virtual environment from anywhere in the filesystem
+- `idpy-jupyter`: starting the Jupyter server associated to the **idea.deploy** virtual environment from anywhere in the filesystem. It should be called after the environment has been loaded with `idpy-load`
+
+Different shell environ
 
 ### Starting the Jupyter server
+Assuming that the installation process has gone smoothly 
 
 ## Windows Installation
 Work in progress...
