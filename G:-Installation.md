@@ -41,9 +41,18 @@ Please, feel free to send a request to support different shell environments or t
 
 ### Starting the Jupyter server
 Assuming that the installation process has gone smoothly, the standard way to use **idpy**, the **idea.deploy** python virtual environment, together with a Jupyter server is to
-1. `$ idpy-go`: get into the root directory
-2. `$ idpy-load`: load the Python virtual environment
-3. `$ idpy-jupyter`: launch the Jupyter server
+1. Get into the root directory
+```bash
+$ idpy-go
+```
+2. Load the Python virtual environment
+```bash
+$ idpy-load
+```
+3. Launch the Jupyter server
+```bash
+$ idpy-jupyter
+```
 4. The terminal will prompt a url for the server that can be copied and pasted in any browser for accessing the notebooks. In the current experience, Firefox and Chrome deliver the best performance, while Safari can yield some issues, especially in the interaction with the Jupyter widgets/notebook extensions.
 
 If one plans for a long use of the Jupyter server then one can execute the steps above in a screen session to be put in the background.
